@@ -1,0 +1,28 @@
+
+# Frontend dependencies and build
+FRONTEND/node_modules/
+FRONTEND/dist/
+FRONTEND/.env
+FRONTEND/.env.*
+
+# Backend build files
+HealthRecordBackend/target/
+
+# Java and IDE files
+*.class
+.idea/
+.vscode/
+.metadata/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
