@@ -15,17 +15,19 @@ pipeline {
             }
         }
 
-        stage('Build Backend Docker Image') {
-            steps {
-                sh 'docker build -f backend.Dockerfile -t $BACKEND_IMAGE:v1 HealthRecordBackend'
-            }
-        }
+        
+stage('Build Backend Docker Image') {
+    steps {
+        sh 'docker build -f HealthRecordBackend/backend.Dockerfile -t $BACKEND_IMAGE:v1 HealthRecordBackend'
+    }
+}
 
-        stage('Build Frontend Docker Image') {
-            steps {
-                sh 'docker build -f frontend.Dockerfile -t $FRONTEND_IMAGE:v1 FRONTEND'
-            }
-        }
+stage('Build Frontend Docker Image') {
+    steps {
+        sh 'docker build -f FRONTEND/frontend.Dockerfile -t $FRONTEND_IMAGE:v1 FRONTEND'
+    }
+}
+
 
         stage('Login to Docker Hub') {
             steps {
