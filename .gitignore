@@ -26,3 +26,10 @@ HealthRecordBackend/target/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Sensitive database backup
+healthdb_backup.sql
+
+# Local environment files
+.env
+.env.*

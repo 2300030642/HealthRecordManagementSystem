@@ -28,7 +28,7 @@ export default function Downloads() {
                 <td>{r.dateString}</td>
                 <td>{r.doctor ? r.doctor.name : r.doctorId}</td>
                 <td>
-                  <a href={`http://localhost:4000/${r.filePath}`} target="_blank" rel="noreferrer">Download</a>
+                  <a href={`${import.meta.env.VITE_API_URL}/${r.filePath}`} target="_blank" rel="noreferrer">Download</a>
                 </td>
               </tr>
             ))}
